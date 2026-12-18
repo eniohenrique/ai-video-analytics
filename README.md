@@ -7,7 +7,7 @@ Laboratório independente de análise de mídia: metadados, transcrição e dete
 
 ## Demonstração online | Live demo
 
-[**Acessar demonstração interativa**](https://enio-henrique-portfolio.enio-henrique12.chatgpt.site/demo.html?project=video) · [Portfólio profissional](https://enio-henrique-portfolio.enio-henrique12.chatgpt.site)
+[**Acessar demonstração interativa**](https://eniohenrique.github.io/demo.html?project=video) · [Portfólio profissional](https://eniohenrique.github.io)
 
 A demo utiliza um vídeo sintético real e permite selecionar mídia local, extrair duração e dimensões e baixar um relatório JSON. O arquivo não é enviado a servidores. Whisper e YOLO não são executados no navegador; a inferência continua opcional no CLI original.
 
