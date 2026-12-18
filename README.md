@@ -4,6 +4,28 @@ Laboratório independente de análise de mídia: metadados, transcrição e dete
 
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white) ![FFmpeg](https://img.shields.io/badge/FFmpeg-media-009639) [![CI](https://github.com/eniohenrique/ai-video-analytics/actions/workflows/ci.yml/badge.svg)](https://github.com/eniohenrique/ai-video-analytics/actions/workflows/ci.yml)
 
+
+## Demonstração online | Live demo
+
+[**Acessar demonstração interativa**](https://enio-henrique-portfolio.enio-henrique12.chatgpt.site/demo.html?project=video) · [Portfólio profissional](https://enio-henrique-portfolio.enio-henrique12.chatgpt.site)
+
+A demo utiliza um vídeo sintético real e permite selecionar mídia local, extrair duração e dimensões e baixar um relatório JSON. O arquivo não é enviado a servidores. Whisper e YOLO não são executados no navegador; a inferência continua opcional no CLI original.
+
+![Screenshot real da demonstração web](docs/demo.jpg)
+
+### Arquitetura da versão web
+
+```mermaid
+flowchart LR
+ A[Vídeo sintético ou arquivo local] --> B[HTMLVideoElement]
+ B --> C[Metadados reais do navegador]
+ C --> D[Relatório JSON]
+ D --> E[Download local]
+ C --> F[Status de engines não solicitados]
+```
+
+A arquitetura original do laboratório está documentada abaixo.
+
 ## Arquitetura
 ```mermaid
 flowchart LR
